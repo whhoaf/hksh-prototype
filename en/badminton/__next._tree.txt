@@ -1,8 +1,8 @@
-:HL["/hksh-prototype/_next/static/css/bde9d949205f7bfc.css","style"]
+:HL["/hksh-prototype/_next/static/css/a4ab486b9227992a.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Figtree:wght@400;500;600&family=Barlow+Condensed:wght@600;700&family=EB+Garamond:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@400&display=swap","style"]
 :HL["/hksh-prototype/assets/logo/hksh-logo.svg","image"]
 :HL["/hksh-prototype/assets/venue/hall-corridor.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"badminton","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","booking","coming-soon","qr","terms","waiver","apple-icon.png","icon.png","version.json"]},"h":65584,"c":"$Q2"}]]
-0:{"b":"amkvYgc36x_0ak5y5MyNk","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"Ngnmz4Wp8ENKDsaCOuVfl","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
